@@ -11,7 +11,7 @@ Tampermonkey skripte za Sinergis (X Express), koje automatizuju posao na ekranim
 | **XE alat (sve u jednom)** | 3.15 | Štampa i Pregled pošiljki | Glavna skripta. Na Štampi: spisak kurira (klik upiše "Kurir preuzeo" i klikne Filter), žuto bojenje O pošiljki. Na Pregledu: **Popuni**, boje za tuđe kurire i otkupninu, **Prebroji**, Excel tuđih pošiljki. Klik na šifru u tabeli je kopira. |
 | **XE prečice** | 2.6 | Svi ekrani | Meni **Prečice** na logu SINERGIS, **Uhvati klikom**, Alt+1-9, izvoz i uvoz. Klik na polje Barkod ga kopira. |
 | **XE zaduženje** | 1.5 | Zaduženje pošiljki | Kurir iz spiska (samo oni koji su i u Traži) → Radnik, Vozilo 7444, Sačuvaj, Akcije > Štampa. |
-| **XE izbor štampe** | 2.2 | Štampa pošiljki | Kvačice na A01, ZM, PP, PO, PA. X01 uči po kuriru, komitentu i primaocu, a firme sa zajedničke liste štampa kod svih kurira. |
+| **XE izbor štampe** | 2.3 | Štampa pošiljki | Kvačice na A01, ZM, PP, PO, PA. X01 uči po kuriru, komitentu i primaocu, a firme sa zajedničke liste štampa kod svih kurira. **Auto:** kad u XE alatu izabereš kurira, poslije Filtera sama označi. |
 | **XE dostavne liste: zadnji broj** | 1.3 | PDF dostavne liste (Stampa.pdf) | Čita zadnji RB po kuriru i pravi TXT "šifra - broj". |
 | **XE ne javlja se** | 1.3 | Pregled nedostavljenih pošiljki | Broji "Primalac se ne javlja" po kuriru (preskače Br.DL veći od 1) i pravi TXT. |
 
@@ -35,7 +35,7 @@ Sve skripte rade na `http://10.172.12.103/` i mogu biti aktivne u isto vrijeme.
 
 ## Pazi
 
-- **Štampa pošiljki:** dok XE izbor štampe radi **Označi** ili **Zapamti**, ne klikaj kurira u panelu XE alata. Tabela se osvježi usred posla.
+- **Štampa pošiljki:** ako klikneš drugog kurira dok XE izbor štampe radi, posao se prekine. Uz **Auto** krene ispočetka za novog kurira, a **Zapamti** tada ništa ne snima.
 - **Novi računar:** ako XE zaduženje, XE dostavne liste ili XE ne javlja se pokažu prazan spisak, u XE alatu isključi i uključi jednog kurira. Tada se spisak ponovo prepiše za ostale skripte.
 
 ## Sadržaj backupa
